@@ -1,168 +1,102 @@
-# 👋 Hi, I'm Saish Chavan
+<p align="center">
+<img src="./assets/banner.png" width="100%" alt="Saish Chavan — Cloud & DevOps Engineer | Generative AI" />
+</p>
 
-### AI/ML Engineer • Generative AI • MLOps • Cloud & DevOps
+Connect with me. 🤝
 
-I build and deploy **AI/ML systems that solve practical problems** — from RAG applications and local LLMs to multi-agent workflows and production-style cloud deployments.
+<p align="left">
+<a href="https://www.linkedin.com/in/saish-chavan" target="_blank">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/Saish-Chavan10" target="_blank">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="mailto:saishchavan154@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://github.com/Saish-Chavan10?tab=repositories" target="_blank">
+<img src="https://img.shields.io/badge/PROJECTS-7B2CBF?style=for-the-badge&logo=rocket&logoColor=white" alt="Projects" />
+</a>
+</p>
 
-My background in **DevOps and cloud infrastructure** helps me bridge the gap between **building AI systems and deploying them reliably**.
+About Me. 🚀
 
----
+<img align="right" width="175" src="./assets/avatar.png" alt="Saish Chavan 3D Developer Avatar" />
 
-## 🧠 About Me
+☁️ Cloud & DevOps Engineer — ex-Powerweave Software Solutions (SaaS microservices, Jenkins CI/CD, AWS & Linux).
 
-- 🤖 Building **Generative AI, RAG, Agentic AI, and Machine Learning applications**
-- 🧩 Working with **LangChain, RAG pipelines, local LLMs, and AI agents**
-- ☁️ Deploying applications with **AWS, Docker, and serverless infrastructure**
-- ⚙️ Strong foundation in **DevOps, CI/CD, containerization, and cloud deployment**
-- 🧠 Exploring **Multi-Agent Systems, LLM orchestration, and MLOps**
-- 🦙 Working with **Ollama and Qwen** for local/private LLM inference
-- 🚀 Interested in building AI systems that are **scalable, practical, and production-ready**
-- 🤝 Open to collaborating on **AI/ML, GenAI, RAG, Agentic AI, and MLOps projects**
+💻 Code ⌨️ · Containerize 🐳 · Deploy ☁️ · Repeat 🔁
 
----
+🤖 Building Generative AI & Multi-Agent Systems with LangGraph, FastMCP, RAG, Amazon Bedrock, and local LLMs.
 
-## 🛠️ Technical Stack
+🐳 Cut ECR container footprint by 43.1% & hardened AWS EKS + CPU HPA on AeroKare Platform.
 
-### 🤖 AI / Machine Learning
+🛡️ Built shift-left DevSecOps CI (strategy.matrix, govulncheck, SonarQube SAST) on DevBoard.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![Qwen](https://img.shields.io/badge/Qwen-6E56CF?style=for-the-badge)
+🧠 Engineered a 5-Agent LangGraph + 3 FastMCP system (WanderMate) & 28K+ vector Medical RAG with 70% AWS cost savings (MedBot).
 
-**Machine Learning • Generative AI • RAG • LLM Applications • AI Agents • Multi-Agent Systems • NLP • Model Inference**
+📍 Based in Mumbai, India · Open to DevOps, Cloud & GenAI Engineer roles (Immediate Joiner).
 
-### ⚡ Backend & APIs
+📫 How to reach me: saishchavan154@gmail.com
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<br clear="right" />
 
-**FastAPI • REST APIs • API Integration • Backend Development**
+Tech Stack. ⚡
 
-### ☁️ Cloud & DevOps
+<p align="left">
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,jenkins,linux,nginx,git,python,fastapi,flask,ts,react,nextjs,postgres,mongodb&perline=8&theme=dark" alt="Saish Chavan Tech Stack" />
+</a>
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+Featured Projects. 🛠️
 
-**AWS • Docker • Kubernetes • CI/CD • Jenkins • GitHub Actions • Serverless Deployment • MLOps**
+<details open>
+<summary><b>✈️ AeroKare Platform</b> — AWS EKS · ECR · Amazon Bedrock · Multi-Stage Docker (<code>-43.1% ECR size</code>)</summary>
+<ul>
+<li>Rebuilt FastAPI &amp; React images with multi-stage non-root Dockerfiles (<code>191.24 MiB → 108.82 MiB</code>; frontend <code>-76.1%</code> on unprivileged Nginx).</li>
+<li>Hardened AWS EKS manifests (<code>2/2</code> replicas, <code>readOnlyRootFilesystem</code>, dropped capabilities, HTTP probes), live CPU HPA (<code>2–4</code> replicas), and Amazon Bedrock (<code>Nova Pro</code>).</li>
+<li><a href="https://github.com/Saish-Chavan10/aeroCare-platform">View Repository →</a></li>
+</ul>
+</details>
 
-### 🗄️ Data & Infrastructure
+<details>
+<summary><b>🛡️ DevBoard CI/CD</b> — GitHub Actions Matrix · govulncheck · SonarQube SAST (<code>6 CVEs caught</code>)</summary>
+<ul>
+<li>Parallelized GitHub Actions via <code>strategy.matrix</code> (<b>20s faster</b> CI runs) with automated Docker publishing.</li>
+<li>Added <code>govulncheck</code> (detected <b>6 reachable CVEs</b> with 14-day artifact reports), remediated 399 npm packages (<b>0 vulnerabilities</b>), and enforced SonarQube SAST Quality Gate (<code>0.0%</code> duplication).</li>
+<li><a href="https://github.com/Saish-Chavan10/devboard">View Repository →</a></li>
+</ul>
+</details>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<details>
+<summary><b>🧭 WanderMate</b> — 5-Agent LangGraph Supervisor · 3 FastMCP Servers · HITL</summary>
+<ul>
+<li>5-agent LangGraph supervisor orchestrating 3 FastMCP servers (<code>MultiServerMCPClient</code>) with <code>PostgresSaver</code> persistence, Human-in-the-Loop (<code>interrupt()/Command(resume)</code>), guardrails, and LangSmith tracing.</li>
+<li><a href="https://github.com/Saish-Chavan10/WanderMate-Travel-Orchestrator">View Repository →</a></li>
+</ul>
+</details>
 
-**PostgreSQL • Supabase • SQL • Git • Linux • Infrastructure Automation**
+<details>
+<summary><b>🩺 MedBot RAG Assistant</b> — 28K+ Pinecone Vectors · Qwen2.5-3B · RAGAS (<code>-70% AWS cost</code>)</summary>
+<ul>
+<li>Indexed 4,500+ pages of medical PDFs into 28,000+ Pinecone vectors with self-hosted <code>Qwen2.5-3B</code> (Ollama) and a 25-question golden-dataset RAGAS evaluation harness on AWS EC2/Lambda/EventBridge.</li>
+<li><a href="https://github.com/Saish-Chavan10/MedBot-RAG-Assistant">View Repository →</a></li>
+</ul>
+</details>
 
----
+Stats. 📊
 
-# 🚀 Featured Projects
+<p align="center">
+<img height="170em" src="https://streak-stats.demolab.com/?user=Saish-Chavan10&theme=tokyonight&hide_border=false&background=0D1117&border=30363D&ring=F59E0B&fire=FF007F&currStreakLabel=00F5D4" alt="GitHub Streak" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Saish-Chavan10&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=00F5D4&icon_color=FF007F&text_color=E6EDF3" alt="GitHub Stats" />
+</p>
 
-## 🧠 Mental Health Score Prediction
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saish-Chavan10&layout=compact&theme=tokyonight&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=00F5D4&text_color=E6EDF3" alt="Most Used Languages" />
+<img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saish-Chavan10&theme=tokyonight" alt="GitHub Profile Summary" />
+</p>
 
-**End-to-end Machine Learning application deployed on AWS Lambda.**
-
-Predicts mental health scores from lifestyle and behavioral data using a trained Scikit-Learn pipeline, FastAPI, Docker, and serverless AWS infrastructure.
-
-### 🔄 Flow
-
-```text
-👤 User
-   ↓
-🌐 Web Interface
-   ↓
-☁️ AWS Lambda URL
-   ↓
-⚡ FastAPI + Mangum
-   ↓
-📊 Pandas Preprocessing
-   ↓
-🧠 Scikit-Learn Pipeline
-   ↓
-📈 Mental Health Score
-   ↓
-🌐 Prediction Response
-```
-🔗 GitHub Repo → https://github.com/Saish-Chavan10/Mental-Health-Score
-
-🔗 View Project → https://tinyurl.com/mental-health-score
-
-
-## 🩺 MedBot — RAG Medical AI Assistant
-RAG-based medical AI assistant powered by a local Qwen LLM.
-Uses a 4,500+ page medical encyclopedia, semantic search, Pinecone, and local Qwen inference through Ollama to generate grounded answers with page-level citations.
-
-### 🔄 Flow
-```
-📚 Medical Encyclopedia
-        ↓
-📄 Document Processing
-        ↓
-✂️ Chunking
-        ↓
-🔢 Embeddings
-        ↓
-🗄️ Pinecone Vector DB
-        ↓
-👤 User Question
-        ↓
-🔎 Semantic Search
-        ↓
-📖 Retrieved Context
-        ↓
-🦙 Qwen + Ollama
-        ↓
-💬 Grounded Answer
-        ↓
-📌 Page Citations
-```
-🔗 GitHub Repo → https://github.com/Saish-Chavan10/MedBot-RAG-Assistant
-
-🔗 View Project → https://cytfru4sqo3ug74ygxzjunv4ve0xdhao.lambda-url.ap-south-1.on.aws/
-
-
-## 🤖 Multi-Agent Research System
-Autonomous AI research system powered by specialized AI agents.
-Coordinates Search, Reader, Writer, and Critic agents to research complex questions, verify information, refine results, and produce structured research reports.
-
-### 🔄 Flow
-```
-👤 Research Question
-        ↓
-🧠 Orchestrator
-        ↓
-🔍 Search Agent
-        ↓
-📖 Reader Agent
-        ↓
-✍️ Writer Agent
-        ↓
-🧐 Critic Agent
-        ↓
-   ┌────┴────┐
-   ↓         ↓
-APPROVED   NEEDS WORK
-   ↓         ↓
-   │     🔄 Revision Loop
-   │         ↓
-   │      Writer → Critic
-   │
-   └─────────┐
-             ↓
-      📊 Final Report
-             ↓
-       🖥️ Streamlit UI
-  ```
-🔗 GitHub Repo → https://github.com/Saish-Chavan10/Multi-Agent-Research-System
-
-🔗 View Project →
-
-## 📫 Connect With Me
-📧 Email: saishchavan154@gmail.com
-
-💻 LinkedIn: [Saish-Chavan10](https://www.linkedin.com/in/saish-chavan/)
-
-⭐ If you find my projects interesting, feel free to explore the repositories and connect with me!
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:7B2CBF,100:FF007F&height=95&section=footer" width="100%" alt="Synthwave Footer" />
+</p>
